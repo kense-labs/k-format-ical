@@ -1,4 +1,4 @@
-namespace core;
+namespace format_ical_core;
 
 import std;
 

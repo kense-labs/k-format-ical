@@ -1,7 +1,7 @@
 namespace format_ical;
 
 import std;
-import .internal.core;
+import .internal.format_ical_core;
 
 struct CalEvent {
     uid:     u8[..47] = "",
@@ -47,11 +47,11 @@ fn read_calendar(src: const u8[:], out: CalEvent&) -> i64 {
         } else if k == "SUMMARY" && v.len <= 63 {
             next.summary = v;
         } else if k == "DTSTART" {
-            let t, ok_t = core::parse_ts(v);
+            let t, ok_t = format_ical_core::parse_ts(v);
             if !ok_t { return 2; }
             next.dtstart = t;
         } else if k == "DTEND" {
-            let t, ok_t = core::parse_ts(v);
+            let t, ok_t = format_ical_core::parse_ts(v);
             if !ok_t { return 2; }
             next.dtend = t;
         }
