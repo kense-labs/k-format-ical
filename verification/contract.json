@@ -3,6 +3,6 @@
   "domain": "覆盖闭合标记、缺失 UID、DTEND < DTSTART 倒置时间与合法日程共 24 组样本。",
   "mutant": [
     "if next.dtend < next.dtstart {",
-    "if next.dtend < next.dtstart - 9999 {"
+    "if next.dtend < next.dtstart - 9999999 {"
   ]
 }
