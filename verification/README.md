@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `1ecbeb42fb17c2c4619c9f1c3662de5bde0d37d5`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `63402730982b687992dfccf5f2eb5c91fe4eb4e7`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为RFC 5545 iCalendar VEVENT 日程解析，校验 BEGIN/END:VEVENT、UID、DTSTART/DTEND 整数时间戳顺序 (DTEND >= DTSTART) 与 SUMMARY。
 - [独立判据及枚举](model.k) 生成 24 个观察值，期望为真的有 4 个，为假的有 20 个。
 - 输入边界为覆盖闭合标记、缺失 UID、DTEND < DTSTART 倒置时间与合法日程共 24 组样本。

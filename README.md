@@ -1,6 +1,6 @@
 # k-format-ical
 
-K0353 · 日程交换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0353 · 日程交换 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 RFC 5545 iCalendar VEVENT 日程解析，校验 BEGIN/END:VEVENT、UID、DTSTART/DTEND 整数时间戳顺序 (DTEND >= DTSTART) 与 SUMMARY。
 
@@ -11,7 +11,7 @@ RFC 5545 iCalendar VEVENT 日程解析，校验 BEGIN/END:VEVENT、UID、DTSTART
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import format_ical;`：
 
 ```sh
-k add kense-labs/k-format-ical --version "^0.1.0"
+k add kense-labs/k-format-ical --version "^0.1.1"
 k lock
 k audit
 ```
