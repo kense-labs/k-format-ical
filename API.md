@@ -3,8 +3,11 @@
 建议导入名为 `format_ical`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-read_calendar(input, options) -> Result
-ical_diagnostic(error) -> Diagnostic
+read_calendar(src, out) -> i64
+write_event(ev, out) -> i64
+count_events(src) -> i64
+events_overlap(a, b) -> bool
+ical_diagnostic(rc) -> const u8[:]
 ```
 
 | 契约 | 含义 |

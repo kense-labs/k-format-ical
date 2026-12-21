@@ -2,6 +2,13 @@
 
 All notable changes to `k-format-ical` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.2.0] - 2026-12-22
+
+### Added
+- `write_event(ev, out)`: serialize a `CalEvent` into a `BEGIN:VEVENT`..`END:VEVENT` block.
+- `count_events(src)`: count `VEVENT` blocks in an iCalendar stream.
+- `events_overlap(a, b)`: check whether two valid `CalEvent` intervals overlap.
+
 ## [0.1.3] - 2026-12-21
 
 ### Performance & Verification

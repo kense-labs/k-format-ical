@@ -27,4 +27,16 @@ fn main() {
             }
         }
     }
+
+    let e1 = format_ical::CalEvent { uid: "e1", summary: "Meet", dtstart: 20260101100000, dtend: 20260101110000, valid: true };
+    let e2 = format_ical::CalEvent { uid: "e2", summary: "", dtstart: 20260101103000, dtend: 20260101120000, valid: true };
+    var buf: u8[..255] = "";
+    let rcw = format_ical::write_event(e1, buf);
+    var rt = format_ical::CalEvent { .. };
+    let rcr = format_ical::read_calendar(buf[..], rt);
+    law(idx, true, rcw == 0 && rcr == 0, rt.uid[..] == "e1" && rt.summary[..] == "Meet");
+    idx += 1;
+
+    let cnt = format_ical::count_events("BEGIN:VEVENT\nEND:VEVENT\nBEGIN:VEVENT\nEND:VEVENT");
+    law(idx, true, format_ical::events_overlap(e1, e2), cnt == 2);
 }
