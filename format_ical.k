@@ -11,7 +11,7 @@ struct CalEvent {
     valid:   bool     = false,
 }
 
-fn ical_diagnostic(rc: i64) -> const u8[:] {
+inline fn ical_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "unclosed_vevent"; }
     if rc == 2 { return "missing_uid_or_dates"; }

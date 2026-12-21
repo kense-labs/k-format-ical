@@ -2,7 +2,7 @@ namespace format_ical_core;
 
 import std;
 
-fn parse_ts(s: const u8[:]) -> i64, bool {
+inline fn parse_ts(s: const u8[:]) -> i64, bool {
     if s.len == 0 || s.len > 16 {
         return 0, false;
     }
