@@ -2,7 +2,14 @@
   "scope": "RFC 5545 iCalendar VEVENT 日程解析，校验 BEGIN/END:VEVENT、UID、DTSTART/DTEND 整数时间戳顺序 (DTEND >= DTSTART) 与 SUMMARY。",
   "domain": "覆盖闭合标记、缺失 UID、DTEND < DTSTART 倒置时间与合法日程共 24 组样本。",
   "mutant": [
-    "if next.dtend < next.dtstart {",
-    "if next.dtend < next.dtstart - 9999999 {"
-  ]
+    "if dtend < dtstart {",
+    "if dtend < dtstart - 9999999 {"
+  ],
+  "verifiedBounds": {
+    "full": 26,
+    "prefix": 25,
+    "previousFull": 24,
+    "previousSource": "5ea4467022ca7d2d1a890cd4080da5ea11346b2f",
+    "preservedRowsSha256": "2d45dc659e3f3324378037709602c5149dc4a535cda6445d2b76515d979ac8e2"
+  }
 }
